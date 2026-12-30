@@ -2,6 +2,8 @@
 
 I build web apps, ML models and the odd arcade game. I'm a Year 3 Computer Science student at the National University of Singapore and a software engineer intern at The Software Practice, where I work on load testing, automated tests and front-end performance.
 
+🌐 **See more of my work at [nathanwyj.vercel.app](https://nathanwyj.vercel.app)**
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-0b0e13?style=for-the-badge&logo=vercel&logoColor=white)](https://nathanwyj.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nathan-wyj/)
 [![Email](https://img.shields.io/badge/Email-C5221F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathanwyj0629@gmail.com)
