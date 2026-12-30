@@ -1,11 +1,69 @@
-# 💫 About Me:
-I am a Year 3 Computer Science undergraduate at the National University of Singapore (NUS), with a strong passion for Machine Learning and Software Engineering. I am drawn to the challenge of building systems that can understand, learn, and reason from data. Whether it is training neural networks or exploring how machines can better comprehend human language, I am constantly seeking to deepen my understanding of the field through coursework, self-directed learning, and hands-on projects.
+# Hi, I'm Nathan 👋
 
+I build web apps, ML models and the odd arcade game. I'm a Year 3 Computer Science student at the National University of Singapore and a software engineer intern at The Software Practice, where I work on load testing, automated tests and front-end performance.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nathan-wong-540188313) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nathanwyj0629@gmail.com) 
+**I'm open to new internships.**
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=flat&logo=expo&logoColor=#D04A37) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=flat&logo=javafx&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0b0e13?style=for-the-badge&logo=vercel&logoColor=white)](https://nathanwyj.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nathan-wyj/)
+[![Email](https://img.shields.io/badge/Email-C5221F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathanwyj0629@gmail.com)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://leetrick.vercel.app"><img src="assets/leetrick.gif" alt="A Leetrick lesson: a two-pointer animation playing beside the Python code it follows"></a>
+      <h3>📜 Leetrick</h3>
+      <p>385 LeetCode tricks, each explained first and then solved step by step. Every NeetCode 150 problem has its own animation.</p>
+      <p><b>JavaScript, HTML, CSS, Pyodide</b></p>
+      <p><a href="https://leetrick.vercel.app">Try it</a> · <a href="https://github.com/Nathan0820/leetrick">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://threadnest-theta.vercel.app"><img src="assets/threadnest.gif" alt="The ThreadNest home feed, where a new post is written and shared"></a>
+      <h3>🧵 ThreadNest</h3>
+      <p>A quiet, members-only place for short posts that start as private drafts. I made its Home feed query 5 times faster by comparing five ways to write it in SQL.</p>
+      <p><b>FastAPI, PostgreSQL, Next.js, TypeScript</b></p>
+      <p><a href="https://threadnest-theta.vercel.app">Try it</a> · <a href="https://github.com/Nathan0820/ThreadNest">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://vit-tv.vercel.app"><img src="assets/vittv.webp" alt="VitTV, an old television with 12 channel buttons, tuned to an art station"></a>
+      <h3>📺 VitTV</h3>
+      <p>A retro television in your browser, with 12 themed stations to flick through using the buttons or your keyboard.</p>
+      <p><b>React, Vite, Tailwind CSS</b></p>
+      <p><a href="https://vit-tv.vercel.app">Try it</a> · <a href="https://github.com/Nathan0820/vitTv">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Nathan0820/SpamMessageDetector"><img src="assets/spam-detector.webp" alt="Text messages sorted into spam and OK, with 97.8% of 558 test messages sorted correctly"></a>
+      <h3>📩 Spam Message Detector</h3>
+      <p>Compares five models on 5,572 text messages. The best one, an SVM, reached 97.8% accuracy and marked no real message in the test set as spam.</p>
+      <p><b>Python, scikit-learn, NLTK</b></p>
+      <p><a href="https://github.com/Nathan0820/SpamMessageDetector">Code and results</a></p>
+    </td>
+  </tr>
+</table>
+
+### More projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| 🗺️ [SnapMap](https://github.com/Nathan0820/SnapMap) | A mobile app that pins your photos and videos to a map | React Native, Expo, Supabase |
+| ☄️ [Deep Asteroids](https://github.com/Nathan0820/deepAsteroidsGame) | An arcade game with three weapons, bombs and power-ups | Python, Pygame |
+| 🧾 [BZNUS](https://github.com/AY2526S2-CS2103T-W09-3/tp) | A customer manager for home food businesses, built in a team of five | Java, JavaFX |
+| 🤖 [my-claude-code](https://github.com/Nathan0820/my-claude-code) | A small coding agent that reads, writes and runs Python files | Python, OpenRouter |
+| 🧠 [TensorTonic solutions](https://github.com/Nathan0820/TensorTonic-Solutions) | Machine learning building blocks written from scratch, such as the Adam optimizer | Python, NumPy |
+
+## 🌱 What I'm building now
+
+**[goPayment](https://github.com/Nathan0820/goPayment)** is a wallet in Go, where PostgreSQL rejects any transaction whose debits and credits don't balance.
+
+I also share my [course notes](https://nathan0820.github.io/vault/) on operating systems (CS2106) and algorithms (CS3230).
+
+## 🧰 Tools I use
+
+- **Languages:** Python, TypeScript, JavaScript, Java, C#, SQL
+- **Web and mobile:** React, Next.js, React Native, Expo, Tailwind CSS, FastAPI, ASP.NET
+- **Data and ML:** PostgreSQL, MySQL, Supabase, scikit-learn, pandas, NumPy
+- **Cloud and testing:** AWS, Docker, GitHub Actions, Playwright, JMeter
